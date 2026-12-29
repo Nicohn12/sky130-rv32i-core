@@ -1,0 +1,25 @@
+# LibreLane / OpenLane / ASIC flow
+runs/
+*.ext
+*.nodes
+*.sim
+*.raw
+*.out
+*.log
+.magic_lock*
+
+# RTL simulation (iverilog, verilator, cocotb)
+*.vvp
+*.vcd
+*.fst
+sim_build/
+obj_dir/
+results.xml
+
+# Python & editors
+__pycache__/
+*.pyc
+.pytest_cache/
+*.bak
+*~
+untitled*

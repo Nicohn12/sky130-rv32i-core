@@ -1,0 +1,18 @@
+{
+  "name": "IIC-OSIC-TOOLS (SKY130 Digital ASIC)",
+  "image": "hpretl/iic-osic-tools:latest",
+  "overrideCommand": true,
+  "containerEnv": {
+    "DISPLAY": ":1"
+  },
+  "forwardPorts": [6080],
+  "portsAttributes": {
+    "6080": {
+      "label": "noVNC Desktop",
+      "onAutoForward": "notify"
+    },
+    "5901": {
+      "onAutoForward": "ignore"
+    }
+  }
+}
