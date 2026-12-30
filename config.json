@@ -1,0 +1,16 @@
+{
+  "DESIGN_NAME": "alu_regfile_top",
+  "VERILOG_FILES": [
+    "dir::rtl/alu.v",
+    "dir::rtl/regfile.v",
+    "dir::rtl/alu_regfile_top.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 30.0,
+  "FP_CORE_UTIL": 25,
+  "PL_TARGET_DENSITY_PCT": 40,
+  "GPL_CELL_PADDING": 4,
+  "DPL_CELL_PADDING": 2,
+  "PDK": "sky130A",
+  "STD_CELL_LIBRARY": "sky130_fd_sc_hd"
+}
